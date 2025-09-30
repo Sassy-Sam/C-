@@ -1,0 +1,8 @@
+*.o
+*.out
+*.exe
+*.so
+*.dat
+*.pdf
+*.txt
+*.docx
